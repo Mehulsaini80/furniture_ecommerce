@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxe Furniture — Premium Furniture for Modern Homes</title>
+  <meta name="description" content="Discover handcrafted premium furniture for modern homes. Timeless designs, exceptional quality." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">Luxe<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="shop.html?category=sofa">Categories</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="navbar__actions">
+        <a href="shop.html" class="nav-cart" aria-label="Cart">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Cart
+          <span class="cart-badge" style="display:none">0</span>
+        </a>
+        <button class="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="hero__eyebrow-line"></span>
+        <span class="hero__eyebrow-text">Est. 2024 — Crafted with care</span>
+      </div>
+      <h1 class="hero__title">
+        Premium<br/>
+        Furniture<br/>
+        for <em>Modern</em><br/>
+        Homes
+      </h1>
+      <p class="hero__subtitle">
+        Thoughtfully designed, hand-crafted pieces that turn every room into a sanctuary. Timeless aesthetics meet everyday comfort.
+      </p>
+      <div class="hero__actions">
+        <a href="shop.html" class="btn btn--primary btn--lg">
+          Explore Collection
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg>
+        </a>
+        <a href="#categories" class="btn btn--ghost">Browse Categories</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <span class="hero__stat-num counter" data-target="1200" data-suffix="+">0</span>
+          <span class="hero__stat-label">Products</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-num counter" data-target="8500" data-suffix="+">0</span>
+          <span class="hero__stat-label">Happy Clients</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-num counter" data-target="15" data-suffix="yr">0</span>
+          <span class="hero__stat-label">Experience</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__img-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1200&q=80"
+          alt="Premium sofa in a modern living room"
+          class="hero__img"
+        />
+        <div class="hero__img-overlay"></div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══ MARQUEE ═══ -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item"><span class="marquee-dot"></span>Free Delivery Over $999</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Handcrafted Quality</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>5-Year Warranty</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Sustainable Materials</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>60-Day Returns</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>White Glove Delivery</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Expert Assembly</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="marquee-item"><span class="marquee-dot"></span>Free Delivery Over $999</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Handcrafted Quality</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>5-Year Warranty</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Sustainable Materials</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>60-Day Returns</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>White Glove Delivery</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Expert Assembly</span>
+    </div>
+  </div>
+
+  <!-- ═══ CATEGORIES ═══ -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="text-center animate-on-scroll">
+        <p class="section-eyebrow">Browse By Type</p>
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-subtitle">From statement sofas to serene bedrooms — discover furniture for every space.</p>
+      </div>
+      <div class="categories-grid">
+
+        <div class="category-card animate-on-scroll" data-category="sofa" data-delay="1">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80" alt="Sofas" loading="lazy" />
+          <div class="category-card__overlay"></div>
+          <div class="category-card__body">
+            <p class="category-card__name">Sofas</p>
+            <p class="category-card__count">12 items</p>
+          </div>
+          <div class="category-card__arrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9,18 15,12 9,6"/></svg>
+          </div>
+        </div>
+
+        <div class="category-card animate-on-scroll" data-category="bed" data-delay="2">
+          <img src="https://images.unsplash.com/photo-1505693314120-0d443867891c?w=400&q=80" alt="Beds" loading="lazy" />
+          <div class="category-card__overlay"></div>
+          <div class="category-card__body">
+            <p class="category-card__name">Beds</p>
+            <p class="category-card__count">8 items</p>
+          </div>
+          <div class="category-card__arrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9,18 15,12 9,6"/></svg>
+          </div>
+        </div>
+
+        <div class="category-card animate-on-scroll" data-category="table" data-delay="3">
+          <img src="https://images.unsplash.com/photo-1615066390971-03e4e1c36ddf?w=400&q=80" alt="Tables" loading="lazy" />
+          <div class="category-card__overlay"></div>
+          <div class="category-card__body">
+            <p class="category-card__name">Tables</p>
+            <p class="category-card__count">15 items</p>
+          </div>
+          <div class="category-card__arrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9,18 15,12 9,6"/></svg>
+          </div>
+        </div>
+
+        <div class="category-card animate-on-scroll" data-category="chair" data-delay="4">
+          <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&q=80" alt="Chairs" loading="lazy" />
+          <div class="category-card__overlay"></div>
+          <div class="category-card__body">
+            <p class="category-card__name">Chairs</p>
+            <p class="category-card__count">10 items</p>
+          </div>
+          <div class="category-card__arrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9,18 15,12 9,6"/></svg>
+          </div>
+        </div>
+
+        <div class="category-card animate-on-scroll" data-category="wardrobe" data-delay="4">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Wardrobes" loading="lazy" />
+          <div class="category-card__overlay"></div>
+          <div class="category-card__body">
+            <p class="category-card__name">Wardrobes</p>
+            <p class="category-card__count">6 items</p>
+          </div>
+          <div class="category-card__arrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9,18 15,12 9,6"/></svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FEATURED PRODUCTS ═══ -->
+  <section class="section section--alt" id="featured">
+    <div class="container">
+      <div class="products-header animate-on-scroll">
+        <div>
+          <p class="section-eyebrow">Carefully Curated</p>
+          <h2 class="section-title">Featured Collection</h2>
+        </div>
+        <a href="shop.html" class="btn btn--outline">
+          View All
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg>
+        </a>
+      </div>
+      <div class="products-grid" id="featured-grid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ STATS ═══ -->
+  <section class="section stats" id="about">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="animate-on-scroll" data-delay="1">
+          <span class="stat__num counter" data-target="1200" data-suffix="+">0</span>
+          <p class="stat__label">Products in Collection</p>
+        </div>
+        <div class="animate-on-scroll" data-delay="2">
+          <span class="stat__num counter" data-target="8500" data-suffix="+">0</span>
+          <p class="stat__label">Happy Customers</p>
+        </div>
+        <div class="animate-on-scroll" data-delay="3">
+          <span class="stat__num counter" data-target="15" data-suffix="">0</span>
+          <p class="stat__label">Years of Craftsmanship</p>
+        </div>
+        <div class="animate-on-scroll" data-delay="4">
+          <span class="stat__num counter" data-target="98" data-suffix="%">0</span>
+          <p class="stat__label">Satisfaction Rate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA BANNER ═══ -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80" alt="" class="cta-banner__bg" aria-hidden="true" />
+        <div class="cta-banner__content">
+          <p class="section-eyebrow">Design Consultation</p>
+          <h2>Let's Design Your Perfect Space Together</h2>
+          <p>Our expert interior designers will help you choose pieces that harmonise with your space, taste, and budget — completely free.</p>
+          <a href="#contact" class="btn btn--accent btn--lg">Book Free Consultation</a>
+        </div>
+        <div></div><!-- spacer for grid -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="section section--alt" id="contact">
+    <div class="container text-center">
+      <p class="section-eyebrow animate-on-scroll">Get In Touch</p>
+      <h2 class="section-title animate-on-scroll">We'd Love to Hear From You</h2>
+      <p class="section-subtitle animate-on-scroll" style="margin-inline:auto;margin-top:1rem;margin-bottom:2.5rem">
+        Visit our showroom or send us a message. Our team responds within 24 hours.
+      </p>
+      <div class="grid-3 animate-on-scroll" style="max-width:720px;margin-inline:auto;margin-top:2rem">
+        <div style="text-align:center;padding:1.5rem;background:var(--clr-bg);border-radius:var(--radius-lg)">
+          <div style="font-size:1.5rem;margin-bottom:.5rem">📍</div>
+          <p style="font-weight:600;margin-bottom:.25rem">Showroom</p>
+          <p style="font-size:.875rem;color:var(--clr-ink-soft)">123 Design Street<br/>Mumbai, India</p>
+        </div>
+        <div style="text-align:center;padding:1.5rem;background:var(--clr-bg);border-radius:var(--radius-lg)">
+          <div style="font-size:1.5rem;margin-bottom:.5rem">📞</div>
+          <p style="font-weight:600;margin-bottom:.25rem">Phone</p>
+          <p style="font-size:.875rem;color:var(--clr-ink-soft)">+91 98765 43210<br/>Mon–Sat 9am–7pm</p>
+        </div>
+        <div style="text-align:center;padding:1.5rem;background:var(--clr-bg);border-radius:var(--radius-lg)">
+          <div style="font-size:1.5rem;margin-bottom:.5rem">✉️</div>
+          <p style="font-weight:600;margin-bottom:.25rem">Email</p>
+          <p style="font-size:.875rem;color:var(--clr-ink-soft)">hello@luxefurniture.com<br/>We reply fast!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="navbar__logo">Luxe<span style="color:var(--clr-accent)">.</span></a>
+          <p class="footer-desc">Premium furniture for those who believe their home is their most important investment. Handcrafted with care, built to last generations.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Pinterest">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 00-3.93 19.19c-.07-.62-.14-1.57.03-2.24l1-4.24s-.26-.52-.26-1.29c0-1.21.7-2.12 1.57-2.12.74 0 1.1.56 1.1 1.23 0 .75-.48 1.87-.73 2.9-.21.87.44 1.57 1.29 1.57 1.55 0 2.59-1.99 2.59-4.34 0-1.79-1.21-3.13-3.39-3.13a3.84 3.84 0 00-4.02 3.89c0 .75.22 1.28.57 1.69.16.19.18.27.12.49l-.21.83c-.07.28-.28.38-.52.28-1.44-.59-2.11-2.17-2.11-3.95 0-2.93 2.49-6.47 7.44-6.47 3.98 0 6.6 2.9 6.6 6.01 0 4.13-2.29 7.22-5.65 7.22-1.13 0-2.2-.61-2.57-1.3l-.74 2.87c-.27 1-.78 2-.12 2.72A9.99 9.99 0 0022 12 10 10 0 0012 2z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="shop.html?category=sofa">Sofas & Sectionals</a></li>
+            <li><a href="shop.html?category=bed">Beds & Frames</a></li>
+            <li><a href="shop.html?category=table">Tables & Desks</a></li>
+            <li><a href="shop.html?category=chair">Chairs & Loungers</a></li>
+            <li><a href="shop.html?category=wardrobe">Wardrobes</a></li>
+            <li><a href="shop.html">New Arrivals</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#">Craftsmanship</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Delivery & Returns</a></li>
+            <li><a href="#">Assembly Guide</a></li>
+            <li><a href="#">Warranty</a></li>
+            <li><a href="#">Care Instructions</a></li>
+            <li><a href="#">Trade Program</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Luxe Furniture. All rights reserved.</p>
+        <div style="display:flex;gap:1.5rem">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
